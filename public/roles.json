@@ -1,0 +1,209 @@
+[
+  {
+    "id": 0,
+    "name": "Dorfbewohnerin",
+    "image": "/roles/0.webp",
+    "icon": "🏠",
+    "accent": "#c59a61",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Keine Nachtaktion. Übrige Spieler werden automatisch zugeordnet; Dorfbewohner kennen sich nicht. Öffentliche Abstimmung per Handzeichen, Enthaltung erlaubt, keine Selbstwahl. Stichwahl bei Gleichstand, danach ggf. niemand ausgeschieden."
+  },
+  {
+    "id": 1,
+    "name": "Frostwolf",
+    "image": "/roles/1.webp",
+    "icon": "🐺",
+    "accent": "#83c7e7",
+    "faction": "Rudel der Frostnacht",
+    "offline": "Nach Wichtel, Nussknacker, Fährtensucher und Schattenwolf, vor Hexe. Ab erster Nacht gemeinsam erwachen, stumme Zeichen, gleichzeitig zeigen. Absolute Mehrheit aller aktiven echten Wölfe; bei Misserfolg einmal wiederholen, dann kein Angriff. Verzicht, Selbstwahl, Rudelmitglied, Falscher Wolf und Partner erlaubt. Leeres oder geschütztes Haus: kein Ersatzziel. Keine Schutz-/Heilinfo. Christkind gemäß eigener Regel. Neue echte Wölfe geheim vorstellen. Sieg bei mindestens so vielen echten Wölfen wie übrigen Aktiven, sofern keine Sonderbedingung Vorrang hat; ohne echte Wölfe Dorf-Sieg vorbehaltlich Sonderbedingungen. Keine Zusatzinfo über weggelassene Rollen. Auch nach Ausscheiden aufrufen. Nur Ziel notieren; Rollen erst am Ende enthüllen."
+  },
+  {
+    "id": 2,
+    "name": "Schattenwolf",
+    "image": "/roles/2.webp",
+    "icon": "🌑",
+    "accent": "#66528c",
+    "faction": "Rudel der Frostnacht",
+    "offline": "Maximal einer, nur mit Sternenseherin, zählt zum Rudel. Separat erfassen. Jede Nacht unmittelbar vor der Wolfsversammlung freiwillig einen anderen aktiven Spieler prüfen, Wiederholung erlaubt. Daumen hoch nur bei tatsächlicher aktueller Sternenseherin, sonst runter, auch bei Scheinrolle. Sonderrolle im Rudel geheim; stumme Mitteilung der Ergebnisse erlaubt. Normale Wolfsstimme. Auch ohne aktive Seherin und nach eigenem Ausscheiden aufrufen. Dieb/Butler ohne Vorwissen. Keine Scheinrolle. Ziel und Ergebnis privat, Rolle erst am Ende öffentlich."
+  },
+  {
+    "id": 3,
+    "name": "Sternenseherin",
+    "image": "/roles/3.webp",
+    "icon": "🌟",
+    "accent": "#e5c477",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Freiwillig eine andere lebende Person pro Nacht prüfen; Wiederholung erlaubt. Daumen hoch = gut, runter = böse. Böse: tatsächliche Wölfe, Grinch, Falscher Wolf, Dieb vor Übernahme. Frostverfluchter vor Umwandlung gut; Liebesbindung ändert die Gesinnung nicht. Betrunkener erhält das Gegenteil. Dieb/Butler erhalten keine früheren Ergebnisse."
+  },
+  {
+    "id": 4,
+    "name": "Schneemann",
+    "image": "/roles/4.webp",
+    "icon": "☃️",
+    "accent": "#91ad85",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Bei jedem Ausscheiden (auch Liebesbindung) verpflichtend einen weiteren aktiven Spieler öffentlich auswählen; nachts am nächsten Morgen, tags sofort. Rolle öffentlich enthüllen. Nussknacker und Schutzengel schützen nicht; Frostverfluchter verwandelt sich nicht. Betrunkener wählt öffentlich, ohne Wirkung. Dieb/Butler erhalten die Fähigkeit. Sieg erst nach allen Folgen."
+  },
+  {
+    "id": 5,
+    "name": "Winterhexe",
+    "image": "/roles/5.webp",
+    "icon": "🧪",
+    "accent": "#8fbc9e",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Je ein Heil- und Gifttrank, beide freiwillig auch in derselben Nacht; Selbstheilung erlaubt. Nur bei verfügbarem Heiltrank tatsächliche gefährdete Wolfsopfer zeigen; geschützte Häuser nicht. Bei zwei Angriffen nur eines heilen; Hausbewohner und besuchender Wichtel gemeinsam retten. Betrunkener sieht echte Wolfsopfer, beide Tränke wirkungslos. Dieb/Butler erhalten beide Tränke neu. Auch nach Verbrauch oder Ausscheiden weiter aufrufen."
+  },
+  {
+    "id": 6,
+    "name": "Weihnachtswichtel",
+    "image": "/roles/6.webp",
+    "icon": "🧝",
+    "accent": "#77c6b4",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Vor Nussknacker und Wölfen: eigenes Haus beliebig oft oder ein fremdes Haus, nicht zweimal nacheinander dasselbe fremde Haus. Besuch bei Wölfen und Falschem Wolf erlaubt; keine Rolleninformation, Gastgeber erfährt nichts. Wolfsangriff auf leeres eigenes Haus wirkungslos; im besuchten Haus beide betroffen, Schutz und Heilung gelten beiden. Gift trifft nur die ausgewählte Person, auch bei Abwesenheit; Schneemann ebenfalls. Wird der ungeschützte frostverfluchte Gastgeber verwandelt, scheidet der Wichtel aus. Betrunkener bleibt tatsächlich zu Hause. Dieb/Butler starten ohne Besuchsbeschränkung des Vorgängers. Auch nach Ausscheiden aufrufen."
+  },
+  {
+    "id": 7,
+    "name": "Weihnachtsmann",
+    "image": "/roles/7.webp",
+    "icon": "🎅",
+    "accent": "#d96666",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Nach der Winterhexe, ab erster Nacht: freiwillig einen Spieler beschenken, Selbstwahl und Wölfe erlaubt, nicht zweimal nacheinander dieselbe Person. Nachts keine Mitteilung; Empfänger vor Dorfversammlung öffentlich bekannt geben, Weihnachtsmann geheim. Doppelte Stimme gilt auch bei Stichwahl und Glockenmeister; Enthaltung lässt beide Stimmen verfallen. Ausscheiden des Empfängers lässt Geschenk verfallen, Ausscheiden des Weihnachtsmanns nach Vergabe nicht. Betrunkener: anderer von der Spielleitung ausgewählter Spieler, tatsächlicher Empfänger nicht zweimal hintereinander; Spielleitung bestimmt ihn manuell. Dieb/Butler starten ohne vorherige Auswahl. Auch nach Ausscheiden aufrufen. Nur ausgeschiedene Person verkünden, keine Stimmenzahlen."
+  },
+  {
+    "id": 8,
+    "name": "Friedhofswächterin",
+    "image": "/roles/8.webp",
+    "icon": "🕯️",
+    "accent": "#a9b5c8",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Pro Nacht freiwillig einen beliebigen ausgeschiedenen Spieler auswählen; tatsächliche Rollenkarte zeigen. Betrunkener erhält eine bewusst von der Spielleitung gewählte falsche Rolle. Dieb/Butler erfahren nur Rollen künftig ausgeschiedener Spieler. Rollen grundsätzlich geheim halten."
+  },
+  {
+    "id": 9,
+    "name": "Grinch",
+    "image": "/roles/9.webp",
+    "icon": "✦",
+    "accent": "#65934b",
+    "faction": "Einzelgänger der Winternacht",
+    "offline": "Maximal einer, kennt eigene Rolle, Einzelgänger, Seherin böse, keine Wolfsspur, Schattenwolf nein. Keine Zusatzinformationen, normale Dorfstimme ohne Selbstwahl. Sieg ausschließlich durch erfolgreiche Dorfwahl einschließlich Stichwahl und Glockenmeister; sofortiges Spielende, gegebenenfalls gemeinsam mit Liebespartner. Andere Ausscheidensursachen kein persönlicher Sieg. Gemischtes Paar als letzte zwei gewinnt gemeinsam. Kein Dorf- oder Wolfssieg ohne erfüllte Paarbedingung. Zählt bei Wolfsmehrheit zu übrigen Aktiven. Darf Rolle behaupten, Karte nicht zeigen. Dieb/Butler übernehmen Siegbedingung. Betrunkener als Grinch scheidet normal aus, kein Sieg und keine Enthüllung. Nur erste Erfassung. Rolle bei persönlichem Sieg oder Spielende öffentlich."
+  },
+  {
+    "id": 10,
+    "name": "Nussknacker",
+    "image": "/roles/10.webp",
+    "icon": "💂",
+    "accent": "#9ab7d2",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Vor den Wölfen, nach dem Wichtel: freiwillig ein Haus schützen, eigenes erlaubt, nicht zweimal hintereinander dasselbe Haus. Schutz gilt beiden Bewohnern, auch gegen beide Jungwolf-Angriffe; verhindert Frostverwandlung. Kein Schutz gegen Gift, Schneemann oder Liebesfolge. Keine Rückmeldung an Nussknacker oder geschützte Person. Betrunkener wählt ohne Wirkung. Dieb/Butler starten ohne vorherige Auswahl. Auch nach Ausscheiden aufrufen."
+  },
+  {
+    "id": 11,
+    "name": "Mistelzweigengel",
+    "image": "/roles/11.webp",
+    "icon": "💘",
+    "accent": "#d99eae",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Erste Nacht: vorab 1–3 Paare, jeder höchstens einmal, Selbstwahl erlaubt. Paare einzeln gemeinsam erwachen lassen; nur Identität, keine Rollen. Engel kennt alle Paare, nicht ihre Rollen. Gleichfraktionale Paare behalten Siegbedingung; gemischte Paare können als letztes Paar oder zusätzlich mit einer ursprünglichen Fraktion gewinnen (Überlebensbedingung noch offen). Jedes gemischte Paar eigene Fraktion. Partner scheiden gemeinsam aus, Verbindung dann öffentlich; Schutzengel schützt nicht. Grinch-Sieg gilt beiden. Rollenwechsel ändern Siegbedingung, nicht Bindung. Gegen Partner stimmen erlaubt. Kein späteres Erwachen, keine neuen Paare bei Übernahme. Betrunkener Engel wählt scheinbare Paare; die Spielleitung bestimmt die tatsächlichen Paare geheim."
+  },
+  {
+    "id": 12,
+    "name": "Schutzengel",
+    "image": "/roles/12.webp",
+    "icon": "🛡️",
+    "accent": "#f4d58a",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Einmaliger automatischer Schutz bei erfolgreicher Dorfabstimmung, auch Stichwahl oder Zusatzwahl. Rolle öffentlich enthüllen; niemand scheidet durch diese Wahl aus. Kein Schutz bei anderen Ursachen. Nach Verbrauch auch am selben Tag ausscheidbar. Dieb/Butler erhalten neuen Schutz. Scheinrolle ohne Wirkung."
+  },
+  {
+    "id": 13,
+    "name": "Betrunkener",
+    "image": "/roles/13.webp",
+    "icon": "☕",
+    "accent": "#b9a48b",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Maximal einmal; Scheinrolle bei Kartenverteilung wählen, anstelle der ausgewählten echten Rolle, ohne zusätzlichen Spielerplatz. Nur Scheinrolle vorstellen und austeilen; wahre Rolle erst am Ende enthüllen. Sternenseherin sieht gut. Dorf-Sieg außer Sonderpaar. Falsche Aktionen ohne Wirkung gemäß Einzelregeln. Friedhofswächter: bewusst falsche Rolle zeigen. Weihnachtsmann: anderen zulässigen Empfänger manuell wählen. Fake Grinch kein Einzelsieg, Fake Dieb kein Wechsel, Fake Falscher Wolf nicht dem Rudel zeigen, Fake Frostverfluchter keine Verwandlung. Fake Butler erhält beim Ausscheiden des Meisters dessen Rolle als neue Scheinrolle, bei ausgeschlossener Rolle gewöhnlicher Dorfbewohner. Echter Dieb/Butler übernimmt Betrunkenen samt Scheinrolle. Friedhofswächter sieht wahre Rolle."
+  },
+  {
+    "id": 14,
+    "name": "Christkind",
+    "image": "/roles/14.webp",
+    "icon": "👼",
+    "accent": "#e5ad88",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Während der Wolfsversammlung freiwillig heimlich Augen öffnen. Bemerkt die Spielleitung dies, warnt sie die Wölfe per Handzeichen ohne Identität zu verraten. Wölfe können selbst beobachten. Keine Rückmeldung an das Christkind, keine Zufallsmechanik, kein separater Nachtaufruf. Keine Scheinrolle. Bei Rollenübernahme keine früheren Informationen."
+  },
+  {
+    "id": 15,
+    "name": "Dieb",
+    "image": "/roles/15.webp",
+    "icon": "🗝️",
+    "accent": "#667078",
+    "faction": "Variable Fraktion",
+    "offline": "Maximal einer. Erste Nacht vor regulären Aktionen verpflichtend anderen aktiven Spieler wählen, keine Rolleninformation. Zu Beginn der nächsten Nacht dessen aktuelle tatsächliche Rolle übernehmen, bisheriger Inhaber wird Dorfbewohner. Ist Ziel ausgeschieden, erneut wählen, unbegrenzt. Beide geheim informieren, Identität des Diebes bleibt geheim. Fraktion und Siegbedingung sofort ändern. Vorher böse, keine Wolfsspur, keine eigene Siegbedingung. Kein Vorwissen übernehmen. Hexe neue Tränke, Schutzengel neuer Schutz, Glockenmeister Verbrauch übernehmen, Schneemann normale Fähigkeit. Weihnachtsmann, Nussknacker und Wichtel erste eigene Auswahl ohne vorherige Einschränkung. Engel keine neuen Paare, Bruder wird Dorfbewohner, Butler neuer Meister. Falscher Wolf dem Rudel nicht melden; echten Wolf geheim vorstellen, bisheriger verliert Wolfsstimme. Frostverfluchter übernimmt aktuellen Fluch bzw. Frostwolf. Grinch Siegbedingung, Betrunkener gleiche Scheinrolle. Fake Dieb wählt ohne Wirkung. Liebesbindungen bleiben personengebunden. Bis Übernahme aufrufen, danach neue Rolle. Ziel, Zeitpunkt und Wechsel privat; ursprüngliche und endgültige Rollen am Ende zeigen."
+  },
+  {
+    "id": 16,
+    "name": "Butler",
+    "image": "/roles/16.webp",
+    "icon": "🛎️",
+    "accent": "#697786",
+    "faction": "Variable Fraktion",
+    "offline": "Erste Nacht einen anderen aktiven Meister wählen, Pflicht, kein Wechsel. Beide kennen keine zusätzlichen Rolleninformationen, Meister kennt Butler nicht. Bei Ausscheiden sofort letzte Rolle geheim übernehmen, sofern Butler aktiv bleibt. Fraktion sofort ändern, kein Vorwissen, eigene Liebesbindung bleibt. Hexe neue Tränke, Schutzengel neuer Schutz, Glocke Verbrauch übernehmen, Engel keine neuen Paare, Bruder wird Dorfbewohner, Falscher Wolf geheim, echter Wolf dem Rudel vorstellen, Grinch eigene Siegbedingung, Betrunkener gleiche Scheinrolle, Dieb darf Ziel wählen. Dieb als Butler wählt eigenen Meister. Fake Butler siehe Betrunkener."
+  },
+  {
+    "id": 17,
+    "name": "Falscher Wolf",
+    "image": "/roles/17.webp",
+    "icon": "🐺",
+    "accent": "#8b694c",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Dorfmitglied, kennt eigene Rolle, keine echten Wölfe. Separat erfassen, bei erster Wolfsversammlung als vermeintliches Mitglied zeigen, Augen geschlossen. Keine Wolfsstimme oder Zielinformation. Sternenseherin sieht böse, Fährtensucher Wolfsspur, Schattenwolf nein. Christkind erkennt nur erwachte Wölfe. Regulär ausscheidbar; zählt zum Dorf, mit echtem Wolf gemischtes Paar. Ausscheiden und Übernahme durch Dieb/Butler dem Rudel nicht verraten. Fake nicht zeigen. Rolle erst am Ende öffentlich."
+  },
+  {
+    "id": 18,
+    "name": "Jungwolf",
+    "image": "/roles/18.webp",
+    "icon": "🐾",
+    "accent": "#83c7e7",
+    "faction": "Rudel der Frostnacht",
+    "offline": "Maximal einer, zählt zum Rudel, separat erfassen, Sonderrolle geheim, normale Wolfsstimme. Ausscheiden durch Dorfwahl einschließlich Stichwahl und Zusatzwahl, Schneemann oder Gift löst in der folgenden Nacht zwei getrennte Wolfsabstimmungen aus. Nicht bei Wolfsangriff oder Liebesfolge. Rudel geheim informieren, Identität nicht nennen. Jeweils absolute Mehrheit, einmal wiederholen, danach betreffender Angriff entfällt. Unterschiedliche Ziele, Verzicht erlaubt, kein Aufsparen. Schutz gilt beiden Angriffen, Hexe sieht beide tatsächlich bedrohten Häuser und rettet höchstens eines. Wichtel und Frostverfluchter nach normalen Regeln. Christkind bei beiden Abstimmungen. Kein Angriff ohne aktive echte Wölfe oder nach Spielende. Dieb übernimmt Fähigkeit, Butler Verbrauchsstatus. Keine Scheinrolle. Nur erste Erfassung, sonst Rudelaufruf. Ziele getrennt privat notieren."
+  },
+  {
+    "id": 19,
+    "name": "Fährtensucher",
+    "image": "/roles/19.webp",
+    "icon": "🧭",
+    "accent": "#a6c8a4",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Vor den Wölfen freiwillig einmal pro Nacht die nächsten aktiven Nachbarn links und rechts im Sitzkreis prüfen. Daumen hoch bei mindestens einer Wolfsspur: echte Wölfe und Falscher Wolf, Frostverfluchter erst nach Verwandlung. Grinch und Dieb zählen nicht. Keine Gegenfähigkeit oder Zufallsmechanik. Betrunkener erhält Gegenteil. Übernahme ohne Vorwissen. Auch nach Ausscheiden aufrufen."
+  },
+  {
+    "id": 20,
+    "name": "Lebkuchenbrüder",
+    "image": "/roles/20.webp",
+    "icon": "🍪",
+    "accent": "#d8a76a",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Genau drei Brüder, gleiche Karten, erste Nacht gemeinsam erkennen, keine geheimen Signale. Unabhängige Stimmen und Dorf-Siegbedingung. Ausscheiden ändert die übrigen Rollen nicht. Dieb/Butler werden Dorfbewohner; übrige Brüder nächste Nacht informieren, bisheriges Wissen bleibt. Keine Scheinrolle."
+  },
+  {
+    "id": 21,
+    "name": "Frostverfluchter",
+    "image": "/roles/21.webp",
+    "icon": "🌘",
+    "accent": "#b4c8dd",
+    "faction": "Variable Fraktion",
+    "offline": "Kennt Fluch. Einmal nach allen Nachtaktionen bei erfolgreichem Wolfsangriff zum gewöhnlichen Frostwolf verwandeln. Schutz und Heilung verhindern dies, Gift hat Vorrang; sonstige Ausscheidensursachen regulär. Hexe sieht nur bedrohten Spieler. Besuchender Wichtel scheidet bei ungeschütztem Angriff aus. Auch zweiter Jungwolf-Angriff möglich. Spieler geheim Karte zeigen, Rudel Identität und bisherige Rolle mitteilen, Stimme ab nächster Nacht. Keine öffentliche Meldung. Seherin/Fährtensucher erst nach Wechsel böse/Wolfsspur. Liebesbindung bleibt, Sieg sofort neu prüfen. Übernahme vor Wechsel Fluch, danach Frostwolf. Fake keine Verwandlung. Am Ende ursprüngliche und endgültige Rolle zeigen."
+  },
+  {
+    "id": 22,
+    "name": "Glockenmeister",
+    "image": "/roles/22.webp",
+    "icon": "🔔",
+    "accent": "#e5c477",
+    "faction": "Gemeinschaft des Weihnachtslichts",
+    "offline": "Einmal freiwillig nach regulärer Dorfwahl samt Folgen, auch am ersten Tag oder ohne Ausscheiden. Nur aktiv und solange kein Sieg feststeht. Öffentlich melden und Rolle enthüllen, sofort zusätzliche Abstimmung ohne Diskussion. Alle Aktiven, normale Stichwahl, doppelte Stimme und Schutzengel gelten. Ursprüngliches Ergebnis bleibt, Fähigkeit auch bei erfolgloser Wahl verbraucht. Dieb/Butler übernehmen Verbrauch. Keine Scheinrolle. Glockensymbol dauerhaft öffentlich, eigener Protokolleintrag."
+  }
+]
